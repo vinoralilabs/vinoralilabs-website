@@ -1,0 +1,11 @@
+# Vinorali Labs
+
+> Small app studio in Karimnagar, Telangana, India. Contact: vinoralilabs@gmail.com
+
+## Nivoloom: App Blocker & Focus (Android)
+- [Nivoloom](https://vinoralilabs.shop/nivoloom/): free Android app blocker. Blocks apps, websites, YouTube Shorts and Instagram Reels; focus sessions, strict focus, schedules, daily limits, scroll meter. No account, no ads, no internet permission. Premium ₹29/month or ₹249/year in India, $1/$10 elsewhere, first 14 days free.
+- [Block YouTube Shorts and Instagram Reels on Android](https://vinoralilabs.shop/nivoloom/block-youtube-shorts-instagram-reels-android)
+- [Strict mode app blocker](https://vinoralilabs.shop/nivoloom/strict-mode-app-blocker)
+- [Focus app for students](https://vinoralilabs.shop/nivoloom/focus-app-for-students)
+- [How Nivoloom compares](https://vinoralilabs.shop/nivoloom/compare)
+- [Google Play](https://play.google.com/store/apps/details?id=com.vinoralilabs.nivoloom)
