@@ -1,0 +1,43 @@
+# Scroll Panda
+
+> Scroll Panda is an Android app, free to download, that counts the short videos you watch, lets you set a daily limit and pauses videos when you reach it. A panda gets sleepier as you scroll.
+
+Made by Vinorali Labs, Telangana, India. Contact: vinoralilabs@gmail.com. Android 8.0 or later. Free to download, with optional Premium through Google Play. No internet access.
+
+## Questions
+
+### What is Scroll Panda?
+Scroll Panda is an Android app, free to download, that counts the short videos you watch, lets you set a daily limit and pauses videos when you reach it. A panda gets sleepier as you scroll.
+
+### Which apps does it count?
+Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight. You can turn each app on or off.
+
+### How do I limit the number of reels I watch?
+Pick a number in Scroll Panda. When you reach it, a pause screen covers the next video. In Gentle mode you can watch 5 more, up to 3 times a day. In Firm mode you cannot.
+
+### How does it work out the time I save?
+It compares the reels you watch with the number you gave at setup, at 20 seconds each. It is an estimate.
+
+### Can it close reels at night?
+Yes. Turn on Night lock and choose your sleep and wake times.
+
+### Why does it need the Accessibility service?
+Android has no other way for an app to notice a swipe inside Reels or Shorts. Scroll Panda asks for your consent first, works only in five video apps, and never reads messages, passwords, what you type or which videos you watch.
+
+### Does it collect my data?
+No. The app has no internet access, no account, no ads and no trackers. Your counts stay on your phone. If you use Android backup, an encrypted copy also goes to your own Google Account, and we cannot open it.
+
+### Can I move to a new phone?
+Yes. If Android backup is on and your phone has a screen lock, your counts and plan can come back when you set up a new phone. You turn on counting again yourself.
+
+### What if counting stops?
+The app tells you and shows the steps to turn it back on. Some phones switch apps off to save battery.
+
+### Is it always exact?
+It is close, but video apps change often, so a count can sometimes be off. In TikTok, Facebook and Snapchat, counting starts from your second swipe.
+
+## Pages
+
+- [Privacy policy](https://vinoralilabs.shop/scrollpanda/privacy/)
+- [Terms](https://vinoralilabs.shop/scrollpanda/terms/)
+- [Play policy report](https://vinoralilabs.shop/scrollpanda/policy-report/)
