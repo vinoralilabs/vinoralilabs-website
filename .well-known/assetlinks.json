@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vinoralilabs.chorenest",
+      "sha256_cert_fingerprints": [
+        "33:E7:C9:F9:12:08:1D:34:80:A9:FF:F4:00:EA:2A:57:A0:31:A9:8D:8E:99:42:BA:8E:E5:C2:85:24:89:2A:7B",
+        "54:FD:7B:87:08:75:1F:BE:FC:C0:47:37:3E:03:A8:34:F5:72:10:21:02:78:CF:C8:CA:75:0D:34:BE:83:6F:64",
+        "65:3E:EA:BE:B0:92:02:DC:F5:93:E2:78:DF:14:B3:2E:58:52:C8:5E:F4:B6:10:5A:DD:02:CE:A8:7E:8C:47:60",
+        "6C:02:A5:FE:43:B3:10:2A:B6:A5:2B:66:A0:ED:5B:35:3A:F2:E5:52:67:BC:9F:22:AF:68:92:9D:75:D2:44:7D"
+      ]
+    }
+  }
+]
