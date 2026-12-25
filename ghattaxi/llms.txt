@@ -1,0 +1,23 @@
+# Ghat Taxi
+
+> A 3D bike taxi game for Android by VINORALILABS. Carry passengers and fragile cargo across 36 places in India. Plays offline. Free, with optional reward ads.
+
+- What is Ghat Taxi? Ghat Taxi is a 3D bike taxi game for Android by VINORALILABS. You carry passengers and fragile cargo across 36 places in India.
+- Do I need to play every day? No. Today's ride pays extra, but there are no streaks, timers or penalties.
+- Can I play Ghat Taxi offline? Yes. The whole game is inside the app. Only the optional reward videos need internet.
+- Is Ghat Taxi free? Yes. There are no in-app purchases. You can choose to watch an ad video for extra game money or fuel. No ad ever plays by itself.
+- What does Ghat mean? A ghat road is a road that climbs a mountain in India. The name also means river steps.
+- Which places are in the game? All 28 states and 8 union territories of India inspire one ride each. The roads and towns are fictional.
+- Which vehicles can I ride? Twelve, including bikes, a scooter, two rickshaws, a bike with a sidecar, an open jeep and a classic cab. You can test ride any of them for free.
+- Is there an easy mode? Yes. Easy ride controls the speed for you, so you only steer. You can also choose large text, less motion and left or right thumb steering.
+- Does Ghat Taxi collect my data? The game has no account, and your progress stays on your phone. The optional ads come from Google AdMob, which collects some device data to show them. The privacy policy explains it.
+- Which phones can run it? Android 8.0 or newer with OpenGL ES 3.0. It is made for landscape play on phones and tablets.
+
+## Pages
+
+- [Game](https://vinoralilabs.shop/ghattaxi/): overview, trailer and questions
+- [Privacy policy](https://vinoralilabs.shop/ghattaxi/privacy/)
+- [Terms](https://vinoralilabs.shop/ghattaxi/terms/)
+- [Google Play policy report](https://vinoralilabs.shop/ghattaxi/play-policy/)
+
+Contact: vinoralilabs@gmail.com
