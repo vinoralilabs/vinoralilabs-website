@@ -541,8 +541,8 @@ footer{padding:44px 0 36px;color:var(--muted);font-size:.9rem}
         <li>No spam. One email per launch.</li>
       </ul>
     </div>
-    <form name="early-access" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company">
-      <input type="hidden" name="form-name" value="early-access">
+    <form name="early-access" id="early">
+      
       <p class="hp"><label>Leave this empty <input name="company"></label></p>
       <div class="f2col">
         <label class="fld">Name<input type="text" name="name" autocomplete="name" required></label>
@@ -625,6 +625,13 @@ const t=document.getElementById('toast');
 document.getElementById('copy').addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText('vinoralilabs@gmail.com');t.textContent='Email address copied'}catch(e){t.textContent='vinoralilabs@gmail.com'}
   t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800);
+});
+// early access: open a ready-filled email
+document.getElementById('early').addEventListener('submit',e=>{
+  e.preventDefault();const d=new FormData(e.target);if(d.get('company'))return;
+  const body='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nApps: '+(d.getAll('apps[]').join(', ')||'any')+'\n\n'+(d.get('message')||'');
+  location.href='mailto:vinoralilabs@gmail.com?subject='+encodeURIComponent('Early access: Vinorali Labs apps')+'&body='+encodeURIComponent(body);
+  t.textContent='Press send in your email app to finish';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),5000);
 });
 // close mobile menu on click
 document.querySelectorAll('#links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));
