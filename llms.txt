@@ -9,3 +9,10 @@
 - [Focus app for students](https://vinoralilabs.shop/nivoloom/focus-app-for-students)
 - [How Nivoloom compares](https://vinoralilabs.shop/nivoloom/compare)
 - [Google Play](https://play.google.com/store/apps/details?id=com.vinoralilabs.nivoloom)
+
+## Pedal Parade: Bicycle Game (Android)
+- [Pedal Parade](https://vinoralilabs.shop/pedalparade/): 3D cycle game set in India for Android 8.0 or later. Ring your bell, friends join, and you lead them to one big parade. 36 places (28 states and 8 union territories), hill rides, fast rides and an Endless ride. 13 cycles. Plays offline, no account, no purchases. Reward videos are optional. In India it is listed as Pedal Parade: Cycle Game India.
+- [Offline cycle game for Android](https://vinoralilabs.shop/pedalparade/offline-cycle-game-android/): what works without internet
+- [How to play Pedal Parade](https://vinoralilabs.shop/pedalparade/how-to-play/): controls, kinds of ride, tips
+- [All 36 places](https://vinoralilabs.shop/pedalparade/36-places/): road and goal in every state and union territory
+- [Google Play](https://play.google.com/store/apps/details?id=com.vinoralilabs.pedalparade)
