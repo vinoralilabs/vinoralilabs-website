@@ -1,0 +1,21 @@
+# Orbis: Ring Puzzle
+
+> Orbis: Ring Puzzle is a free, offline Android puzzle game by Vinorali Labs in which players rotate concentric rings, some linked by gears, to restore a glowing mandala-style pattern.
+
+- Developer: Vinorali Labs (VINORALI LABS), Telangana, India — vinoralilabs@gmail.com
+- Platform: Android 7.0 or later (Google Play, package com.vinoralilabs.orbis)
+- Price: free; supported by AdMob video ads (reward videos optional); one-time "Remove ads" purchase
+- Genre: puzzle, brain game, logic, relaxing
+- Content: 1,000 levels in 50 chapters; Daily Orbit puzzle; weekly 10-puzzle event; Zen mode; 11 themes; 16 achievements; player ranks from Novice to Celestial
+- Mechanics: geared rings (same direction, opposite, double), locked rings, mirror rings, step rings; boss, timed, perfect and shadow levels; three stars for solving in par
+- Extras: pattern gallery with one-tap wallpaper, share cards, daily missions, lucky spin, 7-day rewards
+- Accessibility: guided first level, colour-blind shapes, reduce motion, larger text, smooth mode for older phones
+- Rating: Everyone; target audience 13+
+- Privacy: Vinorali Labs collects no personal data; AdMob may collect device identifiers for ads
+
+## Pages
+- [Game page](https://vinoralilabs.shop/orbis/)
+- [Privacy policy](https://vinoralilabs.shop/orbis/privacy/)
+- [Terms of use](https://vinoralilabs.shop/orbis/terms/)
+- [Google Play policy report](https://vinoralilabs.shop/orbis/play-policy/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.vinoralilabs.orbis)
