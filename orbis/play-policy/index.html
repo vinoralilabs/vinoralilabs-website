@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Play Policy Report — Orbis: Ring Puzzle | Vinorali Labs</title>
+<meta name="description" content="How Orbis: Ring Puzzle meets Google Play policies: target API 36, AdMob ads and consent, Data safety, content rating and permissions.">
+<link rel="canonical" href="https://vinoralilabs.shop/orbis/play-policy/">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf7f2,#120a1f);--ink:light-dark(#1d1626,#f3ecfb);--dim:light-dark(#5d5468,#b6a9c7);--acc:light-dark(#8a5d00,#ffd166);--ok:light-dark(#1f7a4d,#5fd39a);--todo:light-dark(#a4470b,#ffab6b);--line:light-dark(#e6dfd3,#2c1f3f);--card:light-dark(#fff,#1b1029)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:900px;margin:0 auto;padding:40px 18px 64px}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08}
+h1{font-size:46px;margin:0}
+h2{font-size:30px;margin:44px 0 12px}
+a{color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:13px}
+.ok{color:var(--ok);font-weight:700;white-space:nowrap}.todo{color:var(--todo);font-weight:700;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--dim)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:24px;align-items:center}
+.hero svg{width:100%;height:auto}
+.verdict{margin-top:14px;font-size:18px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:22px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.facts b{display:block;font-size:20px}.facts span{color:var(--dim);font-size:13px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.hero svg{max-width:160px}}
+</style>
+<section class="hero">
+<div>
+<h1>Orbis is ready for Google Play review</h1>
+<p class="verdict">Every code-level Play requirement is met, including Google's ad and consent rules. A few Play Console and AdMob steps remain, and only the account owner can do them (listed at the end).</p>
+<p style="color:var(--dim);font-size:14px;margin:0">Orbis: Ring Puzzle · version 1.0 (code 1) · VINORALI LABS · vinoralilabs@gmail.com · report dated 14 December 2026</p>
+</div>
+<svg viewBox="0 0 200 200" aria-label="Orbis rings"><g fill="none" stroke-width="10"><circle cx="100" cy="100" r="88" stroke="#ffd166"/><circle cx="100" cy="100" r="64" stroke="#e0218a" stroke-dasharray="70 18" transform="rotate(14 100 100)"/><circle cx="100" cy="100" r="40" stroke="#2ec4b6" stroke-dasharray="40 14" transform="rotate(-22 100 100)"/></g><circle cx="100" cy="100" r="16" fill="#ff9f1c"/></svg>
+</section>
+<div class="facts">
+<div><b>API 36</b><span>Target SDK (Android 16)</span></div>
+<div><b>1,000</b><span>Levels</span></div>
+<div><b>AdMob</b><span>Video ads, no banners</span></div>
+<div><b>UMP</b><span>Google consent form</span></div>
+<div><b>Everyone</b><span>Expected rating</span></div>
+</div>
+
+<h2>Policy checklist</h2>
+<table class="stack">
+<thead><tr><th>Requirement</th><th>Status</th><th>How Orbis meets it</th></tr></thead>
+<tbody>
+<tr><td>Target API level</td><td class="ok">Met</td><td>targetSdk 36 and compileSdk 36. New apps must target Android 16 (API 36) from 31 Aug 2026.</td></tr>
+<tr><td>App bundle format</td><td class="ok">Ready</td><td>Upload a signed .aab (Build › Generate Signed App Bundle). Use the APK only for testing on your phone.</td></tr>
+<tr><td>16 KB page size / 64-bit</td><td class="ok">Met</td><td>The app has no native code of its own; AdMob 24.x supports 16 KB pages.</td></tr>
+<tr><td>Permissions</td><td class="ok">Met</td><td>INTERNET, ACCESS_NETWORK_STATE and AD_ID (for ads), VIBRATE, SET_WALLPAPER, RECEIVE_BOOT_COMPLETED, and POST_NOTIFICATIONS (asked only when the player turns on the daily reminder). No storage read, photos, location, camera or contacts access.</td></tr>
+<tr><td>Photo and media</td><td class="ok">Met</td><td>Images are saved through Android's MediaStore (no storage permission on Android 10+) or the share sheet, only when the player taps Save or Share. No Photo and Video Permissions declaration is needed.</td></tr>
+<tr><td>User data and privacy policy</td><td class="ok">Met</td><td>The privacy policy names VINORALI LABS, the contact email and AdMob data use, and links to Google's policies. It is linked in Settings › Privacy Policy and must be entered in Play Console.</td></tr>
+<tr><td>Data safety form</td><td class="ok">Ready</td><td>Declares the data AdMob collects. Answers are below.</td></tr>
+<tr><td>Ads declaration</td><td class="ok">Ready</td><td>"Yes, my app contains ads." Play will show a "Contains ads" label.</td></tr>
+<tr><td>Better Ads / disruptive ads</td><td class="ok">Met</td><td>No banners. Full-screen videos only between puzzles, never during play, on launch or on exit; none in the first 10 levels; at most one per 3 wins and 2.5 minutes. The SDK's own close button is never hidden.</td></tr>
+<tr><td>Rewarded ads</td><td class="ok">Met</td><td>Always optional, clearly labelled "▶ Watch", and the reward is given only after the video is finished.</td></tr>
+<tr><td>EU / UK consent (GDPR)</td><td class="ok">Met</td><td>Google's certified consent tool (UMP) runs before ads load. A "Privacy choices" button appears in Settings where required.</td></tr>
+<tr><td>Ad content rating</td><td class="ok">Met</td><td>AdMob max ad content rating set to PG, suitable for a calm puzzle game.</td></tr>
+<tr><td>Families / target audience</td><td class="ok">Ready</td><td>Age groups 13–15, 16–17, 18+ (not under 13), so the Families ad rules do not apply. Answer "No" to "appeals to children".</td></tr>
+<tr><td>Content rating (IARC)</td><td class="ok">Ready</td><td>No violence, fear, sexuality, gambling, language, drugs, user chat or purchases. Expected result: Everyone / PEGI 3 / IARC 3+.</td></tr>
+<tr><td>Accessibility API</td><td class="ok">Not used</td><td>Orbis does not use AccessibilityService, so no Accessibility declaration or video is needed.</td></tr>
+<tr><td>Metadata and store listing</td><td class="ok">Met</td><td>No ranking claims ("#1", "best"), no "no ads" claim, no keyword stuffing, no Google Play badges in graphics. Screenshots show real gameplay.</td></tr>
+<tr><td>Deceptive behaviour</td><td class="ok">Met</td><td>The app does exactly what the listing says. No hidden features and no external downloads.</td></tr>
+<tr><td>WebView safety</td><td class="ok">Met</td><td>Loads only its own bundled files. Navigation away is blocked. Ads are shown by the native AdMob SDK, not inside the WebView.</td></tr>
+<tr><td>Back gesture (Android 16)</td><td class="ok">Met</td><td>Predictive back is handled, so back goes up one screen and exits only from home.</td></tr>
+<tr><td>Large screens</td><td class="ok">Met</td><td>Layout adapts to any size. Android 16 ignores the portrait lock on tablets, and the board resizes correctly.</td></tr>
+<tr><td>Account deletion</td><td class="ok">Not needed</td><td>The app has no accounts.</td></tr>
+<tr><td>Notifications</td><td class="ok">Met</td><td>Off by default. One reminder a day at 7 PM, only after the player opts in. Inexact alarm, so no exact-alarm permission is needed.</td></tr>
+<tr><td>Lucky spin</td><td class="ok">Met</td><td>One free spin a day, plus up to 3 via optional rewarded videos. No purchase is possible and prizes are in-game only, so Play's gambling and loot-box rules do not apply.</td></tr>
+<tr><td>In-app purchase</td><td class="ok">Met</td><td>One non-consumable product, <b>remove_ads</b>, sold only through Google Play Billing (Billing Library 7). Purchases are acknowledged and restored automatically. Play will show "In-app purchases" on the listing.</td></tr>
+<tr><td>Accessibility</td><td class="ok">Met</td><td>Colour-blind shapes, Reduce motion (also follows the phone's setting), Larger text, and a guided first level. Icon buttons have spoken labels for TalkBack.</td></tr>
+<tr><td>Ratings prompt</td><td class="ok">Met</td><td>Uses Google's in-app review card only, shown after a 3-star win. No question is asked first and no reward is offered for rating, as Play policy requires.</td></tr>
+<tr><td>Virtual currency</td><td class="ok">Met</td><td>Orbs are earned in play only. They cannot be bought, sold, cashed out or traded, so no gambling or payments rules apply.</td></tr>
+<tr><td>Intellectual property</td><td class="ok">Met</td><td>All art, sound and code are original. Patterns and sounds are generated by the app's own code.</td></tr>
+</tbody></table>
+
+<h2>Data safety answers</h2>
+<p style="color:var(--dim);font-size:14px;margin-top:-4px">Based on Google's AdMob Data safety guidance. VINORALI LABS itself collects nothing; the SDK does.</p>
+<table class="stack">
+<thead><tr><th>Data type</th><th>Collected</th><th>Shared</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Location › Approximate location</td><td>Yes</td><td>Yes</td><td>Advertising, Analytics, Fraud prevention</td></tr>
+<tr><td>App activity › App interactions</td><td>Yes</td><td>Yes</td><td>Advertising, Analytics, Fraud prevention</td></tr>
+<tr><td>App info and performance › Diagnostics</td><td>Yes</td><td>Yes</td><td>Advertising, Analytics, Fraud prevention</td></tr>
+<tr><td>Device or other IDs</td><td>Yes</td><td>Yes</td><td>Advertising, Analytics, Fraud prevention</td></tr>
+<tr><td>Financial info › Purchase history</td><td>Yes</td><td>No</td><td>App functionality (knowing if "Remove ads" was bought)</td></tr>
+</tbody></table>
+<div class="card" style="margin-top:14px">
+<p style="margin-top:0"><b>Is all of the user data collected by your app encrypted in transit?</b> Yes.</p>
+<p><b>Is collection required or optional?</b> Required (players can't turn ads off inside the app).</p>
+<p style="margin-bottom:0"><b>Do you provide a way for users to request that their data is deleted?</b> No. There are no accounts; progress is removed by uninstalling, and the advertising ID is reset in Android settings.</p>
+</div>
+
+<h2>Content rating answers</h2>
+<table class="stack">
+<thead><tr><th>Question</th><th>Answer</th></tr></thead>
+<tbody>
+<tr><td>Category</td><td>Game › Puzzle</td></tr>
+<tr><td>Violence, blood, fear, sexuality, nudity</td><td>No</td></tr>
+<tr><td>Crude humour or bad language</td><td>No</td></tr>
+<tr><td>Drugs, alcohol, tobacco</td><td>No</td></tr>
+<tr><td>Gambling or simulated gambling</td><td>No</td></tr>
+<tr><td>Users can interact or share content</td><td>No</td></tr>
+<tr><td>Shares user location</td><td>No</td></tr>
+<tr><td>Digital purchases</td><td>No</td></tr>
+</tbody></table>
+
+<h2>Store listing (ASO)</h2>
+<style>
+.f{margin-bottom:16px}.f label{display:flex;justify-content:space-between;align-items:center;color:var(--dim);font-size:13px;font-weight:600;margin-bottom:6px}
+.f pre{white-space:pre-wrap;margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font:15px/1.55 Inter,system-ui,sans-serif}
+.f button{font:600 13px Inter,sans-serif;color:var(--acc);background:none;border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-height:36px;cursor:pointer}
+</style>
+<div class="f"><label>App name · 18 of 30 characters <button data-c="t1">Copy</button></label><pre id="t1">Orbis: Ring Puzzle</pre></div>
+<div class="f"><label>Short description · 78 of 80 <button data-c="t2">Copy</button></label><pre id="t2">Rotate the rings, restore the pattern. 1,000 calm brain puzzles. Play offline.</pre></div>
+<div class="f"><label>Full description <button data-c="t3">Copy</button></label><pre id="t3">Turn the rings. Restore the pattern.
+
+Orbis is a calm, beautiful ring puzzle. Each level is a glowing circular pattern split into rings. Drag the rings to rotate them and line everything up again. Simple to learn, surprisingly deep.
+
+GEARS CHANGE EVERYTHING
+Some rings are geared together. Turn one and another moves with it, the same way, the opposite way or twice as far. Locked rings can only be moved by their gear. Every puzzle becomes a small logic challenge: which ring do you turn first?
+
+EVERY CHAPTER FEELS NEW
+Each chapter has its own colours and art style: stained glass, sacred geometry, rose waves, star maps and more. Watch out for Boss levels, Timed runs, Perfect puzzles with a turn limit, and Shadow rings that stay hidden until they click into place.
+
+SOLVE IN PAR FOR 3 STARS
+Every puzzle has a perfect solution. Match the par (fewest turns) to earn three stars. Stuck? A hint shows your next move.
+
+REWARDS EVERY DAY
+Earn Orbs for every solve, claim a daily reward that grows for 7 days, open a star chest every 30 stars and keep your daily puzzle streak alive. Spend Orbs on hints and premium themes.
+
+A REASON TO PLAY EVERY DAY
+Three daily missions, a lucky spin, a 7-day reward ladder and an optional gentle reminder. Climb from Novice to Celestial as you earn XP, and follow your progress on a glowing star path.
+
+FEELS ALIVE
+Flick a ring and it spins with momentum, then clicks into place with a soft bounce. The light on the board follows your phone's tilt, and every chapter has its own calm music that grows as rings align.
+
+A NEW EVENT EVERY WEEK
+Ten fresh puzzles every Monday, with a big Orb prize for finishing them all.
+
+COLLECT EVERY PATTERN
+Every pattern you solve goes into your Gallery. Set your favourite as your phone wallpaper, save it, or share it with friends.
+
+WHAT'S INSIDE
+• 1,000 levels across 50 chapters, from relaxing to brain-bending
+• Mirror rings and Step rings add new twists as you go
+• 16 achievements to earn
+• Daily puzzle with a streak to keep you coming back
+• Zen mode: endless patterns, no move counter, soothing ambient sound
+• 10 stunning themes to unlock, from Neon Orbit and Royal Gold to Sakura and Aurora
+• Smooth rotation with satisfying haptic clicks
+• Undo, restart and hints anytime
+
+MADE FOR EVERYONE
+A guided first puzzle, colour-blind shapes, reduce motion, larger text and a smooth mode for older phones.
+
+PLAY ANYWHERE
+• Play offline anytime
+• No account, no sign-in
+• Tiny download
+
+If you enjoy rotate puzzles, ring puzzles, brain teasers, logic games or relaxing mandala-style art, Orbis is made for you.
+
+Questions or ideas? Write to vinoralilabs@gmail.com
+Developed by VINORALI LABS.</pre></div>
+<table class="stack">
+<thead><tr><th>Field</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td>App or game</td><td>Game</td></tr>
+<tr><td>Category</td><td>Puzzle</td></tr>
+<tr><td>Tags (pick up to 5)</td><td>Puzzle, Brain games, Logic, Relaxing, Offline</td></tr>
+<tr><td>Contact email</td><td>vinoralilabs@gmail.com</td></tr>
+<tr><td>Price</td><td>Free</td></tr>
+<tr><td>Contains ads</td><td>Yes</td></tr>
+<tr><td>Main keywords used</td><td>rotate, rings, ring puzzle, pattern, brain, logic, puzzle, offline, daily puzzle, rewards, zen, relaxing, mandala</td></tr>
+</tbody></table>
+
+<h2>Graphics delivered</h2>
+<table class="stack">
+<thead><tr><th>Asset</th><th>Size</th><th>Play requirement</th></tr></thead>
+<tbody>
+<tr><td>App icon</td><td>512 × 512 PNG</td><td>Required</td></tr>
+<tr><td>Feature graphic</td><td>1024 × 500 PNG</td><td>Required</td></tr>
+<tr><td>Phone screenshots (8)</td><td>1080 × 1920 PNG, 9:16</td><td>2–8 required; 4+ needed for featuring</td></tr>
+<tr><td>Promo video</td><td>1920 × 1080 MP4, 43 s</td><td>Optional; upload to YouTube, then paste the link</td></tr>
+</tbody></table>
+
+<h2>Remaining steps for the account owner</h2>
+<table class="stack">
+<thead><tr><th>Step</th><th>Status</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Publish privacy policy</td><td class="todo">To do</td><td>Make the privacy policy page public, then paste its link in App content › Privacy policy.</td></tr>
+<tr><td>AdMob setup</td><td class="todo">To do</td><td>Create the app in AdMob, make one Interstitial (video) and one Rewarded ad unit, and paste the three IDs into app/build.gradle (release). Until then ads stay off in release builds.</td></tr>
+<tr><td>AdMob consent message</td><td class="todo">To do</td><td>In AdMob › Privacy &amp; messaging, create and publish a GDPR message for this app so the consent form appears.</td></tr>
+<tr><td>app-ads.txt</td><td class="todo">Recommended</td><td>Add a website to the Play listing and host the app-ads.txt line AdMob gives you, or ad earnings can be limited.</td></tr>
+<tr><td>Remove ads product</td><td class="todo">To do</td><td>Set up a payments profile, then in Play Console › Monetize › In-app products create product ID <b>remove_ads</b> (one-time, suggested ₹99–149 / $2.99) and activate it. It can only be bought once the app is on a testing track.</td></tr>
+<tr><td>Pre-registration</td><td class="todo">Recommended</td><td>Turn on pre-registration 3–6 weeks before launch with auto install, and add the reward product <b>founder_reward</b> (unlocks the Founder Gold theme).</td></tr>
+<tr><td>Translations</td><td class="todo">Optional</td><td>Add the Spanish, Portuguese, Indonesian, German and French listings from store/translations.</td></tr>
+<tr><td>Build signed bundle</td><td class="todo">To do</td><td>In Android Studio, sign with your upload key and enrol in Play App Signing.</td></tr>
+<tr><td>App content forms</td><td class="todo">To do</td><td>Fill in Data safety, Ads, Target audience and Content rating using the answers above.</td></tr>
+<tr><td>Store listing</td><td class="todo">To do</td><td>Paste the text above and upload the icon, feature graphic and screenshots.</td></tr>
+<tr><td>Promo video</td><td class="todo">Optional</td><td>Upload to YouTube as Public or Unlisted with ads off, then paste the URL.</td></tr>
+<tr><td>Testing track</td><td class="todo">Check</td><td>Personal accounts created after Nov 2023 need a closed test with 12 testers for 14 days before production.</td></tr>
+</tbody></table>
+
+<p style="margin-top:40px;color:var(--dim);font-size:14px">Prepared for VINORALI LABS · vinoralilabs@gmail.com. This report checks the app against Google Play policies as published in December 2026. Google makes the final review decision.</p>
+</main>
+<script>{
+for(const b of document.querySelectorAll('[data-c]'))b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.c).textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',1600)});
+}</script>
+</body>
+</html>
